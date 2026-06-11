@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abhinav's professional E-Portfolio. B.Tech student in Artificial Intelligence & Machine Learning at Reva University. Full Stack Developer, AI & ML Enthusiast.">
+  <title>Abhinav | AI & ML Student Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Neural Canvas Background -->
+  <canvas id="neural-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-btn">
+        <span class="logo-accent">&lt;</span>Abhinav<span class="logo-accent"> /&gt;</span>
+      </a>
+      
+      <!-- Mobile Menu Toggle -->
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link" id="nav-about-link">About</a>
+        <a href="#skills" class="nav-link" id="nav-skills-link">Skills</a>
+        <a href="#projects" class="nav-link" id="nav-projects-link">Projects</a>
+        <a href="#education" class="nav-link" id="nav-education-link">Education</a>
+        <a href="#achievements" class="nav-link" id="nav-achievements-link">Achievements</a>
+        <a href="#contact" class="nav-link nav-contact-btn" id="nav-contact-btn-link">Let's Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span> Available for Projects & Learning
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Abhinav</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I specialize in <span id="typed-text"></span><span class="typed-cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            B.Tech student specializing in Artificial Intelligence and Machine Learning. Motivated to apply programming expertise, explore state-of-the-art AI practices, and build innovative software solutions.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" id="hero-view-work">View Projects</a>
+            <a href="#contact" class="btn btn-secondary" id="hero-contact-me">Get in Touch</a>
+          </div>
+        </div>
+        
+        <!-- Interactive Code Showcase Visual -->
+        <div class="hero-visual">
+          <div class="glass-terminal">
+            <div class="terminal-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">developer_profile.py</span>
+            </div>
+            <div class="terminal-body">
+              <pre><code><span class="keyword">class</span> <span class="class-name">Developer</span>:
+    <span class="keyword">def</span> <span class="function">__init__</span>(self):
+        self.name = <span class="string">"Abhinav"</span>
+        self.role = <span class="string">"AI & ML Student"</span>
+        self.college = <span class="string">"Reva University"</span>
+        self.cgpa = <span class="number">9.2</span>
+        
+    <span class="keyword">def</span> <span class="function">get_skills</span>(self):
+        <span class="keyword">return</span> [
+            <span class="string">"Python"</span>, <span class="string">"C"</span>, 
+            <span class="string">"Machine Learning"</span>, 
+            <span class="string">"Data Structures"</span>,
+            <span class="string">"Problem Solving"</span>
+        ]
+
+    <span class="keyword">def</span> <span class="function">say_hello</span>(self):
+        print(<span class="string">"Building the future with intelligent systems!"</span>)
+
+me = Developer()
+me.say_hello()</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator" id="scroll-indicator">
+        <a href="#about" aria-label="Scroll down">
+          <span class="mouse-icon">
+            <span class="mouse-wheel"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section scroll-reveal" id="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+          <div class="section-underline"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am an enthusiastic and motivated <strong>B.Tech student specializing in Artificial Intelligence and Machine Learning</strong> at <strong>Reva University</strong>. With an academic background centered on computer science and mathematical foundations, I enjoy exploring the intersection of code, data, and intelligent architectures.
+            </p>
+            <p>
+              My coding journey started with mastering structural foundations in <strong>C Programming</strong> and expanded into data manipulation and scripting with <strong>Python</strong>. I focus on understanding the theoretical foundations of machine learning and data structures, translating them into working local solutions.
+            </p>
+            <div class="info-grid">
+              <div class="info-item">
+                <span class="info-label">Location</span>
+                <span class="info-value">Karnataka, India</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Degree</span>
+                <span class="info-value">B.Tech - AI & ML</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">University</span>
+                <span class="info-value">Reva University</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">Current CGPA</span>
+                <span class="info-value">9.2 / 10</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-cards">
+            <div class="stat-card">
+              <div class="stat-icon pink-gradient">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <h3>9.2 CGPA</h3>
+              <p>Consistently maintaining excellent academic standing and understanding of computer science principles.</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon blue-gradient">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              </div>
+              <h3>AI & ML Focus</h3>
+              <p>Diving deep into intelligent models, data analytics, structures, and algorithmic puzzle solving.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section scroll-reveal" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="section-underline"></div>
+        </div>
+        
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div class="skills-card">
+            <div class="skills-card-header">
+              <div class="skill-category-icon purple-glow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+              <h3>Programming</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Python</span>
+                  <span>Intermediate</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar purple-bar" style="width: 80%;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>C Programming</span>
+                  <span>Intermediate</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar purple-bar" style="width: 75%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Technologies -->
+          <div class="skills-card">
+            <div class="skills-card-header">
+              <div class="skill-category-icon cyan-glow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+              </div>
+              <h3>Tools & Ecosystems</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Git & GitHub</span>
+                  <span>Basic</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar cyan-bar" style="width: 65%;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Jupyter Notebook</span>
+                  <span>Competent</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar cyan-bar" style="width: 80%;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>VS Code</span>
+                  <span>Proficient</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar cyan-bar" style="width: 85%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Concepts -->
+          <div class="skills-card">
+            <div class="skills-card-header">
+              <div class="skill-category-icon pink-glow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+              </div>
+              <h3>Foundations & Concepts</h3>
+            </div>
+            <div class="skills-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>OOP (Python)</span>
+                  <span>Strong Concept</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar pink-bar" style="width: 75%;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Data Structures Basics</span>
+                  <span>Solid</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar pink-bar" style="width: 70%;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Machine Learning Basics</span>
+                  <span>Academic Focus</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar pink-bar" style="width: 65%;"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span>Problem Solving</span>
+                  <span>Active Practice</span>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-bar pink-bar" style="width: 75%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section scroll-reveal" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Academic Projects</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Iris Dataset Analysis -->
+          <div class="project-card" id="project-card-iris">
+            <div class="project-image iris-bg">
+              <div class="project-overlay">
+                <span class="project-category">Machine Learning / Python</span>
+              </div>
+              <div class="neural-nodes-decorative"></div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Pandas</span>
+                <span class="tag">NumPy</span>
+                <span class="tag">Matplotlib</span>
+              </div>
+              <h3 class="project-title">Iris Dataset Analysis</h3>
+              <p class="project-desc">
+                Exploratory Data Analysis (EDA) on the classic Iris dataset to analyze flower species distributions and feature correlations.
+              </p>
+              <button class="btn btn-card modal-trigger" data-modal="modal-iris" id="open-iris-details">View Details</button>
+            </div>
+          </div>
+
+          <!-- Project 2: 2D Graphics Editor -->
+          <div class="project-card" id="project-card-graphics">
+            <div class="project-image graphics-bg">
+              <div class="project-overlay">
+                <span class="project-category">Systems Programming / C</span>
+              </div>
+              <div class="matrix-decorative"></div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="tag">C Language</span>
+                <span class="tag">Structures</span>
+                <span class="tag">File Handling</span>
+                <span class="tag">Memory Mgmt</span>
+              </div>
+              <h3 class="project-title">2D Graphics Editor using C</h3>
+              <p class="project-desc">
+                A menu-driven CLI graphics editor that creates, saves, and manipulates geometric vector shapes using structured memory.
+              </p>
+              <button class="btn btn-card modal-trigger" data-modal="modal-graphics" id="open-graphics-details">View Details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Modals -->
+    <!-- Iris Modal -->
+    <div class="modal" id="modal-iris" aria-hidden="true">
+      <div class="modal-backdrop"></div>
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close modal" id="close-iris-modal">&times;</button>
+        <div class="modal-header">
+          <span class="modal-label">Python & Data Science Project</span>
+          <h3 class="modal-title">Iris Dataset Analysis</h3>
+        </div>
+        <div class="modal-body">
+          <p class="modal-highlight">Performed Exploratory Data Analysis (EDA) and built statistical summaries of the classic Iris dataset.</p>
+          
+          <h4>Key Implementations:</h4>
+          <ul>
+            <li>Utilized <strong>Pandas</strong> and <strong>NumPy</strong> to cleanse, structure, and inspect flower dimensional statistics.</li>
+            <li>Constructed distribution plots and correlation heatmaps using <strong>Matplotlib</strong> and Seaborn templates.</li>
+            <li>Classified feature vectors to outline logical boundaries separating Iris Setosa, Versicolor, and Virginica.</li>
+            <li>Generated reusable Jupyter Notebook reports formatting analysis summaries.</li>
+          </ul>
+          
+          <div class="modal-meta-grid">
+            <div>
+              <strong>Role:</strong>
+              <span>Individual Student</span>
+            </div>
+            <div>
+              <strong>Duration:</strong>
+              <span>Academic Assignment</span>
+            </div>
+            <div>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/abhinavmunnoli1238-maker/E-Portfolio" target="_blank" rel="noopener">Repo Link</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Graphics Modal -->
+    <div class="modal" id="modal-graphics" aria-hidden="true">
+      <div class="modal-backdrop"></div>
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close modal" id="close-graphics-modal">&times;</button>
+        <div class="modal-header">
+          <span class="modal-label">C programming / File Systems</span>
+          <h3 class="modal-title">2D Graphics Editor using C</h3>
+        </div>
+        <div class="modal-body">
+          <p class="modal-highlight">Designed and coded a interactive CLI-based 2D vector editor relying on fundamental C capabilities.</p>
+          
+          <h4>Key Implementations:</h4>
+          <ul>
+            <li>Engineered custom shape components using C <strong>Structures</strong> and pointer unions.</li>
+            <li>Developed memory allocations for dynamic runtime object modification and shape array tracking.</li>
+            <li>Implemented a file-system saving protocol to export vector canvas files and reload workspace state.</li>
+            <li>Programmed custom console coordinate maps rendering representations of geometric grids.</li>
+          </ul>
+          
+          <div class="modal-meta-grid">
+            <div>
+              <strong>Role:</strong>
+              <span>Individual Student</span>
+            </div>
+            <div>
+              <strong>Duration:</strong>
+              <span>Academic Assignment</span>
+            </div>
+            <div>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/abhinavmunnoli1238-maker/E-Portfolio" target="_blank" rel="noopener">Repo Link</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Education & Certifications Timeline -->
+    <section class="education-section scroll-reveal" id="education">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Education & Certifications</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="education-grid">
+          <!-- Left side: Education Timeline -->
+          <div class="timeline-container">
+            <h3 class="subtitle-timeline">Academic Timeline</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content-box">
+                  <span class="timeline-date">2025 - 2029 (Expected)</span>
+                  <h4>Bachelor of Technology (B.Tech)</h4>
+                  <p class="timeline-specialization">Artificial Intelligence & Machine Learning</p>
+                  <p class="timeline-institution">Reva University, Bengaluru</p>
+                  <div class="timeline-details">
+                    <span><strong>Current CGPA:</strong> 9.2 / 10.0</span>
+                    <div class="coursework-chips">
+                      <span class="chip">C Programming</span>
+                      <span class="chip">Python Programming</span>
+                      <span class="chip">Data Structures</span>
+                      <span class="chip">AI Fundamentals</span>
+                      <span class="chip">ML Basics</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right side: Certifications -->
+          <div class="certifications-container">
+            <h3 class="subtitle-timeline">Certifications</h3>
+            <div class="certs-list">
+              <div class="cert-item">
+                <div class="cert-icon-box">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div class="cert-info">
+                  <h4>Python Programming Certification</h4>
+                  <p>Comprehensive syntax, OOP, modules and data structures foundations.</p>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon-box">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div class="cert-info">
+                  <h4>Introduction to Artificial Intelligence</h4>
+                  <p>Heuristics, search spaces, game theory, logic agents, and neural network introductory structures.</p>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-icon-box">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div class="cert-info">
+                  <h4>Machine Learning Fundamentals</h4>
+                  <p>Linear regressions, decision trees, KNN classifiers, validation datasets, and training splits.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Soft Skills Section -->
+    <section class="achievements-section scroll-reveal" id="achievements">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Achievements & Strengths</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- Achievements Card -->
+          <div class="achieve-card glass-card">
+            <h3>Key Achievements</h3>
+            <ul class="styled-list">
+              <li>
+                <div class="list-bullet"></div>
+                <p>Successfully coded multiple complex algorithm sets in C and Python, optimizing data sorting runtimes.</p>
+              </li>
+              <li>
+                <div class="list-bullet"></div>
+                <p>Participated actively in technical workshops, collegiate coding events, and AI hackathons.</p>
+              </li>
+              <li>
+                <div class="list-bullet"></div>
+                <p>Engineered structured solutions for academic mini-projects across core database/programming courses.</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Soft Skills Card -->
+          <div class="achieve-card glass-card">
+            <h3>Core Strengths</h3>
+            <div class="soft-skills-grid">
+              <span class="skill-tag">Problem Solving</span>
+              <span class="skill-tag">Teamwork</span>
+              <span class="skill-tag">Communication</span>
+              <span class="skill-tag">Quick Learning</span>
+              <span class="skill-tag">Time Management</span>
+            </div>
+          </div>
+
+          <!-- Languages Card -->
+          <div class="achieve-card glass-card">
+            <h3>Languages</h3>
+            <div class="languages-list">
+              <div class="lang-item">
+                <span class="lang-name">English</span>
+                <span class="lang-proficiency">Professional Proficiency</span>
+              </div>
+              <div class="lang-item">
+                <span class="lang-name">Hindi</span>
+                <span class="lang-proficiency">Conversational</span>
+              </div>
+              <div class="lang-item">
+                <span class="lang-name">Kannada</span>
+                <span class="lang-proficiency">Native / Conversational</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section scroll-reveal" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Let's Connect</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info-panel">
+            <h3>Drop Me a Line</h3>
+            <p>I am seeking internships, collaborative coding projects, and learning opportunities. Feel free to contact me using the form or direct coordinates.</p>
+            
+            <div class="contact-methods">
+              <div class="method-item">
+                <div class="method-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="method-details">
+                  <span>Email</span>
+                  <a href="mailto:abhinavmunnoli1238@gmail.com" class="method-link">abhinavmunnoli1238@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="method-item">
+                <div class="method-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div class="method-details">
+                  <span>Phone</span>
+                  <a href="tel:+917676631365" class="method-link">+91 7676631365</a>
+                </div>
+              </div>
+
+              <div class="method-item">
+                <div class="method-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </div>
+                <div class="method-details">
+                  <span>GitHub</span>
+                  <a href="https://github.com/abhinavmunnoli1238-maker/E-Portfolio" target="_blank" rel="noopener" class="method-link">github.com/abhinavmunnoli1238-maker</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-panel glass-card">
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="form-name">Name</label>
+                <input type="text" id="form-name" placeholder="John Doe" required>
+                <span class="error-msg" id="name-error">Please enter your name.</span>
+              </div>
+              <div class="form-group">
+                <label for="form-email">Email</label>
+                <input type="email" id="form-email" placeholder="john@example.com" required>
+                <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+              </div>
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" rows="5" placeholder="Let's build something cool..." required></textarea>
+                <span class="error-msg" id="message-error">Please enter your message.</span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-submit" id="form-submit-btn">
+                <span>Send Message</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="submit-arrow"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+            <div class="form-success-message" id="form-success" aria-live="polite">
+              <div class="success-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <h3>Message Sent Successfully!</h3>
+              <p>Thank you for reaching out. I'll get back to you as soon as possible!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="declaration">
+        <p class="declaration-title">Declaration</p>
+        <p class="declaration-text">"I hereby declare that the information provided above is true and correct to the best of my knowledge."</p>
+        <p class="signature">Abhinav</p>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Abhinav. All rights reserved.</p>
+        <p class="footer-location">Karnataka, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
